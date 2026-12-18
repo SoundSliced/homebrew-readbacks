@@ -1,12 +1,12 @@
 class Readbacks < Formula
   desc "Local-first aviation recording investigation workbench"
-  homepage "https://readbacks.pages.dev/"
-  version "0.4.0"
+  homepage "https://soundsliced.com/readbacks/"
+  version "0.4.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://readbacks.pages.dev/downloads/releases/0.4.0/Readbacks-0.4.0-macos-arm64.tar.gz"
-      sha256 "15463f49f6c0afd3d403b518d42fe8564a1e718fc02e2f188498f811426ec92f"
+      url "https://github.com/SoundSliced/readbacks-releases/releases/download/v0.4.1/Readbacks-0.4.1-macos-arm64.tar.gz"
+      sha256 "201b88c0730f48e5e1343001ff83b2e4f033b00dab913a66696f25474692490f"
     else
       raise "Readbacks requires an Apple Silicon Mac."
     end
